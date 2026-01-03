@@ -1,0 +1,92 @@
+
+/*body {
+  font-size: 18px;
+  margin: 40px;
+}
+.child{
+    color:rgb(68, 0, 255);
+}
+
+/*tablette */ 
+/*@media (max-width: 768px) {
+  body {
+    font-size: 16px;
+    margin: 20px;
+    background-color: aqua;
+  }
+  .child{
+    color:yellow;
+}
+
+}
+
+/*mobile*/
+/*@media (max-width: 480px) {
+  body {
+    font-size: 14px;
+    margin: 10px;
+    background-color: black;
+  }
+  .child{
+    color:brown;
+}
+
+}
+
+*/ 
+.ecits{
+   font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+}
+.connConnexion{
+
+  padding: 7px;
+  color: black;
+  border-radius: 20px;
+   text-decoration: none;
+}
+.connConnexion:hover{
+    background-color: rgb(181, 181, 184);
+    color: black;
+}
+
+.conneSINC{
+  text-decoration:none;
+  padding:7px;
+  color: black;
+  border-radius:20px;
+
+}
+
+.conneSINC:hover{
+  background-color: rgb(181,181,184);
+  color: black;
+}
+
+.hero-section {
+  position: relative;
+  height: 40vh;
+  background-image: url('masta.jpeg');
+  background-size: cover;
+  background-position: center;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2; 
+}
+
+.hero-section::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background-color: rgba(0,0,0,0.5); 
+  z-index: 1; 
+}
+.maman {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight:900;
+  font-style: italic;
+}
