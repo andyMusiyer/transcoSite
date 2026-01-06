@@ -1,57 +1,129 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TRANSCO TM</title>
-    <link rel="shortcut icon" href="transcoLogo555carre.jpg" type="image/png">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
-    <link rel="stylesheet" href="style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Lexend+Mega:wght@800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Lexend+Mega:wght@800&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TRANSCO TM</title>
+  <link rel="shortcut icon" href="image2vector.svg" type="image/png">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="responsive.css">
+  <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-   <header>
-  <nav class="navbar navbar-light bg-light">
-    <div class="container-fluid">
-      <a class="navbar-brand" href="#">
-        <img src="Transco_logo.jpg" alt="" width="130" height="44" class="d-inline-block align-text-top">
-      </a>
-      <div>
-        <a href="connexion.html" class="me-3 connConnexion">Connexion</a>
-        <a href="connexion.html" class="ms-3 conneSINC">S'inscrire </a>
-        <button onclick="Sombre()" type="button" class="btn btn-light">Clair</button>
-        <button onclick="Clair()" type="button" class="btn btn-dark">Sombre</button>
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar navbar-light bg-light">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#">
+          <img src="image2vector.svg" alt="" width="50" height="30" class="d-inline-block align-text-top">
+        </a>
+        <div>
+          <a href="connexion.html" class="me-3 connConnexion
+connConnexion">Connexion</a>
+          <a href="connexion.html" class="ms-3 conneSINC" >S'inscrire</a>
+          <button onclick="Sombre()" type="button" class="btnStyle"><img src="icons8-sun.svg" alt="" height="30px"></button>
+          <button onclick="Clair()" type="button" class="btnStyle"><img src="moon.png" alt="" height="20px"></button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-section d-flex align-items-center justify-content-center text-center bg-dark text-white" style="height: 60vh;">
+    <div class="hero-content">
+      <h1 class="display-4 maman">TRANSCO</h1>
+      <p class="lead ecits">Site Officiel de l'Etablissement Public de transport au Congo, spécialisé dans le transport en commun.</p>
+      <p class="lead ecits">L'assurance de se déplacer autrement.</p>
+    </div>
+  </section>
+
+<section class="container my-5">
+  <div class="row justify-content-center gap-3">
+    
+    <!-- Card 1 -->
+    <div class="col-auto mb-4">
+      <div class="card cardStyles border-0 shadow rounded text-center">
+        <img src="bus.png" class="card-img-top" alt="Image 1">
+        <div class="card-body">
+          <h5 class="card-title">Titre 1</h5>
+          
       </div>
     </div>
-  </nav>
-</header>
-<section>
-    <section class="hero-section d-flex align-items-center justify-content-center text-center"> 
-        <div class="hero-content"> 
-        <h1 class="display-4 text-white maman  ">TRANSCO</h1> 
-        <p class="lead text-white ecits">Site Officiel de l'Etablissement Public de transport au Congo, specialisé dans le transport en commun.</p>
-        <p class="lead text-white ecits"> L'assurance de se dépalcer autrement.</p>
-        
+
+    <!-- Card 2 -->
+    <div class="col-auto mb-4">
+      <div class="card cardStyles border-0 shadow rounded text-center">
+        <img src="deal.png" class="card-img-top" alt="Image 2">
+        <div class="card-body">
+          <h5 class="card-title">Titre 2</h5>
          
-        </div> 
-    </section>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="col-auto mb-4">
+      <div class="card cardStyles border-0 shadow rounded text-center">
+        <img src="clock.png" class="card-img-top" alt="Image 3">
+        <div class="card-body">
+          <h5 class="card-title">Titre 3</h5>
+         
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="col-auto mb-4">
+      <div class="card cardStyles border-0 shadow rounded text-center">
+        <img src="support.png" class="card-img-top" alt="Image 4">
+        <div class="card-body">
+          <h5 class="card-title">Titre 4</h5>
+        
+        </div>
+      </div>
+    </div>
+
+  </div>
 </section>
 
-</section>
 
-    
+  <!-- Cards Section -->
+  <section class="container my-5">
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card">
+          <img src="sectionPhoto4.jpeg" class="card-img-top" alt="...">
+          <div class="card-body">
+            <h5 class="card-title">Un nouvel arrivage</h5>
+            <p class="card-text">Toute une collection de bus qui roulent dans toute la ville de Kinshasa.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card">
+          <img src="sectionPhoto1.jpg" class="card-img-top" alt="...">
+          <div class="card-body">
+            <h5 class="card-title">Voyagez en toute sécurité</h5>
+           
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card">
+          <img src="sectionPhoto5.jpg" class="card-img-top" alt="...">
+          <div class="card-body">
+            <h5 class="card-title">Confort garanti</h5>
+            <p class="card-text">Profitez d’un transport moderne et adapté à vos besoins.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script src="index.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
-    <script src="index.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4" crossorigin="anonymous"></script>
 </html>

@@ -34,34 +34,61 @@
 }
 
 */ 
+
 .ecits{
    font-family: "Poppins", sans-serif;
   font-weight: 500;
   font-style: normal;
 }
 .connConnexion{
-
   padding: 7px;
-  color: black;
   border-radius: 20px;
-   text-decoration: none;
+  border: 1px;
+  text-decoration: none;
+  color: black;
 }
 .connConnexion:hover{
-    background-color: rgb(181, 181, 184);
-    color: black;
+  border-color: #949393;
+  background-color: rgb(183, 183, 184);
+  color: black;                                      
+  border-style: groove;
+}                                 
+.btnStyle{
+  height: 25px;
+  text-decoration: none;
+  border: none;
+
+}
+.cardStyle{
+  height: 100px;
+  width: 80px;
+  border: none;
+  
+}
+.cardStyles {
+    width: 250px;   
+    height: 350px; 
 }
 
+.btnStyle:hover{
+  height: 30px;
+}
 .conneSINC{
-  text-decoration:none;
-  padding:7px;
+ padding: 7px;
+  border-radius: 20px;
+  border: 1px;
+  text-decoration: none;
   color: black;
-  border-radius:20px;
+  transition: 1;
 
 }
 
 .conneSINC:hover{
-  background-color: rgb(181,181,184);
-  color: black;
+  border-color: #949393;
+  background-color:white;
+  color: black;                                      
+  border-style: groove;
+  transition: 2s;
 }
 
 .hero-section {
@@ -89,4 +116,40 @@
   font-optical-sizing: auto;
   font-weight:900;
   font-style: italic;
+}
+
+.grid-section {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); 
+  gap: 20px;  
+  padding: 40px;
+}
+.void{
+  height: 200px;
+}
+.square {
+  position: relative;
+  height: 250px;
+  background-image: url('image.jpg'); /* ton image */
+  background-size: cover;
+  background-position: center;
+  border: 2px solid #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 1.5rem;
+  z-index: 2;
+}
+
+.square::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background-color: rgba(0,0,0,0.5); /* voile sombre */
+  z-index: 1;
+}
+.square h2 {
+  position: relative;
+  z-index: 3; /* texte au-dessus du voile */
 }
