@@ -1,0 +1,182 @@
+
+/*body {
+  font-size: 18px;
+  margin: 40px;
+}
+.child{
+    color:rgb(68, 0, 255);
+}
+
+/*tablette */ 
+/*@media (max-width: 768px) {
+  body {
+    font-size: 16px;
+    margin: 20px;
+    background-color: aqua;
+  }
+  .child{
+    color:yellow;
+}
+
+}
+
+/*mobile*/
+/*@media (max-width: 480px) {
+  body {
+    font-size: 14px;
+    margin: 10px;
+    background-color: black;
+  }
+  .child{
+    color:brown;
+}
+
+}
+
+*/ 
+body{
+  background-color: #fff;
+}
+.ecits{
+   font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+}
+.connConnexion{
+  padding: 7px;
+  border-radius: 20px;
+  border: 1px;
+  text-decoration: none;
+  color: black;
+}
+.connConnexion:hover{
+  border-color: #949393;
+  background-color: rgb(183, 183, 184);
+  color: black;                                      
+  border-style: groove;
+}                                 
+.btnStyle{
+  text-decoration: none;
+  border: none;
+
+}
+.cardStyle{
+  height: 100px;
+  width: 80px;
+  border: none;
+  
+}
+.cardStyles {
+    width: 250px;   
+    height: 350px; 
+}
+
+
+.conneSINC{
+ padding: 7px;
+  border-radius: 20px;
+  border: 1px;
+  text-decoration: none;
+  color: black;
+  transition: 1;
+
+}
+
+.conneSINC:hover{
+  border-color: #fffdfd;
+  background-color:white;
+  color: black;                                      
+  border-style: groove;
+  transition: 2s;
+}
+
+.hero-section {
+  position: relative;
+  height: 40vh;
+  /*background-image: url('masta.jpeg');*/
+  /*mask-image: linear-gradient(#fff 80%,transparent);*/
+  background-size:cover;
+  background-position: center;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2; 
+}
+
+.hero-section::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  z-index: 1; 
+}
+.maman {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight:900;
+  font-style: italic;
+}
+
+.grid-section {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); 
+  gap: 20px;  
+  padding: 40px;
+}
+.void{
+  height: 200px;
+}
+.square {
+  position: relative;
+  height: 250px;
+  background-image: url('image.jpg'); /* ton image */
+  background-size: cover;
+  background-position: center;
+  border: 2px solid #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 1.5rem;
+  z-index: 2;
+}
+
+.square::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background-color: rgba(0,0,0,0.5); /* voile sombre */
+  z-index: 1;
+}
+.square h2 {
+  position: relative;
+  z-index: 3; /* texte au-dessus du voile */
+}
+
+.loginSection{
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  align-content: stretch;
+  gap: 0px;
+}
+.loginDiv{
+ 
+}
+.secVoid{
+  height: 100px;
+}
+
+.observe {
+  opacity: 0;
+  transform: translateY(20px); /* petit décalage vers le bas */
+  transition: opacity 0.8s ease, transform 0.8s ease;
+  transition: 2s;
+}
+
+.observe.visible {
+  opacity: 1;
+  transform: translateY(0);
+  transition: 2s;
+}
+
