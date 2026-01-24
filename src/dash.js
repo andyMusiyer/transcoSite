@@ -34,17 +34,17 @@ const buses = [
     }
 ];
 
-// Données des arrêts et distances (en km)
+// Données des arrêts et distances
 const routes = {
-    "kinshasa-center": { name: "Kinshasa Centre", price_base: 0 },
-    "ndjili": { name: "Ndjili", price_base: 8 },
-    "kasavubu": { name: "Kasavubu", price_base: 5 },
-    "kin-mall": { name: "Kin Mall", price_base: 4 },
-    "njili-airport": { name: "Aéroport Ndjili", price_base: 12 }
+    "kinshasa-center": { name: "Kinshasa Centre", distance: 0 },
+    "ndjili": { name: "Ndjili", distance: 2 },
+    "kasavubu": { name: "Kasavubu", distance: 1.5 },
+    "kin-mall": { name: "Kin Mall", distance: 1 },
+    "njili-airport": { name: "Aéroport Ndjili", distance: 3 }
 };
 
-// Prix par km
-const PRICE_PER_KM = 50;
+// Prix par unité de distance (en $)
+const PRICE_PER_UNIT = 1;
 
 // Fonction pour charger les bus disponibles
 function loadBuses() {
@@ -87,15 +87,16 @@ function loadRoutes() {
     for (const [key, route] of Object.entries(routes)) {
         const routeCard = document.createElement('div');
         routeCard.className = 'col-md-4 col-lg-2 mb-3';
+        const price = route.distance * PRICE_PER_UNIT;
         routeCard.innerHTML = `
             <div class="card text-center" style="border-radius: 10px; border: 2px solid #e0e0e0;">
                 <div class="card-body p-3">
                     <h6 class="card-title">${route.name}</h6>
                     <p class="text-muted small mb-2">
-                        <strong>${route.price_base} km</strong> du centre
+                        <strong>${route.distance}</strong> unités
                     </p>
                     <p class="text-info fw-bold">
-                        À partir de ${route.price_base * PRICE_PER_KM} $
+                        À partir de ${price.toFixed(2)} $
                     </p>
                 </div>
             </div>
@@ -139,12 +140,12 @@ function calculatePrice() {
     }
     
     // Calcul de la distance (simplifié)
-    const departurePrice = routes[departure].price_base;
-    const destinationPrice = routes[destination].price_base;
-    const distance = Math.abs(destinationPrice - departurePrice);
+    const departureDistance = routes[departure].distance;
+    const destinationDistance = routes[destination].distance;
+    const distance = Math.abs(destinationDistance - departureDistance);
     
-    // Calcul du prix
-    const basePrice = distance * PRICE_PER_KM;
+    // Calcul du prix (entre 1$ et 5$)
+    const basePrice = Math.max(1, distance * PRICE_PER_UNIT);
     const totalPrice = basePrice * passengers;
     const pricePerPassenger = basePrice;
     
