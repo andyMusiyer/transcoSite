@@ -86,7 +86,7 @@ body{
   margin: 20px 0 10px 0;
   background-color: #ffffff;
   border: none;
-  color: white;
+  color: rgb(0, 0, 0);
   font-size: 15px;
   font-weight: 500;
   border-radius: 10px;
@@ -96,7 +96,8 @@ body{
 }
 
 .button-submit:hover {
-  background-color: #252727;
+  background-color: #ffffff;
+  border: 1px;
 }
 
 .p {
