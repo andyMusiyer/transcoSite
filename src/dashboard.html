@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - TRANSCO TM</title>
+    <link href="../bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="responsive.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            background-color: #f8f9fa;
+        }
+        .navbar-brand img {
+            max-height: 40px;
+        }
+        .bus-card {
+            border: none;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+        .bus-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+        .available-badge {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            background-color: #28a745;
+            color: white;
+            padding: 5px 10px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: bold;
+        }
+        .calc-section {
+            background: white;
+            border-radius: 10px;
+            padding: 30px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            margin-top: 30px;
+        }
+        .price-display {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
+            border-radius: 10px;
+            text-align: center;
+            margin-top: 20px;
+        }
+        .price-display h3 {
+            font-size: 14px;
+            opacity: 0.9;
+            margin-bottom: 10px;
+        }
+        .price-display .total-price {
+            font-size: 40px;
+            font-weight: bold;
+        }
+        .select-box {
+            border-radius: 8px;
+            border: 2px solid #e0e0e0;
+            padding: 12px;
+            transition: border-color 0.3s ease;
+        }
+        .select-box:focus {
+            border-color: #667eea;
+            box-shadow: 0 0 0 0.2rem rgba(102, 126, 234, 0.25);
+            outline: none;
+        }
+        .stats-box {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            margin-bottom: 20px;
+        }
+        .stats-box h5 {
+            color: #667eea;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        .stats-box .number {
+            font-size: 32px;
+            font-weight: bold;
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-light bg-light sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">
+                <img src="../assets/sectionPhoto.png" alt="TRANSCO TM" class="d-inline-block align-text-top">
+                <span class="ms-2">TRANSCO TM - Dashboard</span>
+            </a>
+            <div>
+                <button class="btn btn-light" onclick="location.href='index.html'">
+                    <i class="bi bi-house-fill"></i> Accueil
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container-fluid py-5">
+        <!-- Statistics Section -->
+        <div class="row mb-5">
+            <div class="col-md-4">
+                <div class="stats-box">
+                    <h5>Bus Disponibles</h5>
+                    <div class="number" id="totalBuses">12</div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="stats-box">
+                    <h5>Trajets Disponibles</h5>
+                    <div class="number" id="totalRoutes">28</div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="stats-box">
+                    <h5>Prix Moyen</h5>
+                    <div class="number" id="avgPrice">500 $</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Buses Available Section -->
+        <h2 class="mb-4">Bus Disponibles</h2>
+        <div class="row mb-5" id="busesList">
+            <!-- Bus cards will be dynamically loaded here -->
+        </div>
+
+        <!-- Calculation Section -->
+        <div class="calc-section">
+            <h3 class="mb-4">Calculer le Coût de Votre Trajet</h3>
+            
+            <div class="row">
+                <div class="col-md-6 mb-4">
+                    <label class="form-label fw-bold">Point de Départ</label>
+                    <select class="form-select select-box" id="departure">
+                        <option value="">Sélectionnez un point de départ</option>
+                        <option value="kinshasa-center">Kinshasa Centre</option>
+                        <option value="ndjili">Ndjili</option>
+                        <option value="kasavubu">Kasavubu</option>
+                        <option value="kin-mall">Kin Mall</option>
+                        <option value="njili-airport">Aéroport Ndjili</option>
+                    </select>
+                </div>
+
+                <div class="col-md-6 mb-4">
+                    <label class="form-label fw-bold">Point d'Arrivée</label>
+                    <select class="form-select select-box" id="destination">
+                        <option value="">Sélectionnez un point d'arrivée</option>
+                        <option value="kinshasa-center">Kinshasa Centre</option>
+                        <option value="ndjili">Ndjili</option>
+                        <option value="kasavubu">Kasavubu</option>
+                        <option value="kin-mall">Kin Mall</option>
+                        <option value="njili-airport">Aéroport Ndjili</option>
+                    </select>
+                </div>
+
+                <div class="col-md-6 mb-4">
+                    <label class="form-label fw-bold">Nombre de Passagers</label>
+                    <input type="number" class="form-control select-box" id="passengers" min="1" max="50" value="1" placeholder="Nombre de passagers">
+                </div>
+
+                <div class="col-md-6 mb-4">
+                    <label class="form-label fw-bold">Date de Départ</label>
+                    <input type="date" class="form-control select-box" id="departureDate">
+                </div>
+            </div>
+
+            <div class="row mt-4">
+                <div class="col-md-12">
+                    <button class="btn btn-primary btn-lg w-100" onclick="calculatePrice()">
+                        <i class="bi bi-calculator"></i> Calculer le Coût
+                    </button>
+                </div>
+            </div>
+
+            <!-- Price Display -->
+            <div class="price-display" id="priceDisplay" style="display: none;">
+                <h3>Coût Total Estimé</h3>
+                <div class="total-price" id="totalPrice">0 $</div>
+                <small class="mt-3 d-block">Prix par passager: <span id="pricePerPassenger">0 $</span></small>
+            </div>
+        </div>
+
+        <!-- Routes Info Section -->
+        <div class="calc-section mt-5">
+            <h3 class="mb-4">Informations sur les Arrêts</h3>
+            <div class="row" id="routesList">
+                <!-- Routes will be dynamically loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-light text-center py-4 mt-5">
+        <p class="text-muted">TRANSCO TM © 2026 - Tous droits réservés</p>
+    </footer>
+
+    <script src="../bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="dash.js"></script>
+</body>
+</html>
