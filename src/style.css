@@ -34,9 +34,119 @@
 }
 
 */ 
+
+/*navbar style est ici */
+
+/* ========================================
+   EFFETS AVANCÉS NAVBAR
+   Ce qui ne peut pas être fait avec Bootstrap seul
+   ======================================== */
+
+/* 1. EFFET DE VERRE DÉPOLI (blur) - Non supporté par Bootstrap natif */
+.navbar {
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(100px);
+    background-color: rgba(255, 255, 255, 0.85) !important;
+    transition: all 0.3s ease;
+    height: 80px;
+}
+
+/* 2. COMPORTEMENT AU SCROLL (optionnel) */
+.navbar.scrolled {
+    background-color: rgba(255, 255, 255, 0.95) !important;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    height: 70px;
+}
+
+/* 3. ANIMATIONS HOVER AVANCÉES */
+.nav-link {
+    position: relative;
+    color: #475569 !important;
+    transition: all 0.2s ease;
+}
+
+.nav-link:hover {
+    color: #0d6efd !important;
+    background-color: rgba(13, 110, 253, 0.05);
+    transform: translateY(-1px);
+}
+
+/* Soulignement animé au survol */
+.nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: 4px;
+    left: 50%;
+    width: 0;
+    height: 2px;
+    background-color: #0d6efd;
+    transition: all 0.3s ease;
+    transform: translateX(-50%);
+    border-radius: 2px;
+}
+
+.nav-link:hover::after {
+    width: 60%;
+}
+
+/* 4. ANIMATION BOUTON */
+.btn-dark {
+    transition: all 0.3s ease;
+}
+
+.btn-dark:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.btn-dark:hover i {
+    transform: translateX(3px);
+}
+
+.btn-dark i {
+    transition: transform 0.2s ease;
+}
+
+/* 5. RESPONSIVE MOBILE - Ajustements */
+@media (max-width: 991px) {
+    .navbar {
+        height: auto;
+        padding-top: 0.75rem;
+        padding-bottom: 0.75rem;
+    }
+    
+    .navbar-collapse {
+        background: rgba(255, 255, 255, 0.98);
+        backdrop-filter: blur(20px);
+        border-radius: 16px;
+        margin-top: 1rem;
+        padding: 1.5rem;
+        box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+        border: 1px solid rgba(0, 0, 0, 0.05);
+    }
+    
+    .nav-link:hover {
+        background-color: rgba(13, 110, 253, 0.08);
+        transform: none;
+    }
+    
+    .btn-dark {
+        width: 100%;
+        justify-content: center;
+    }
+}
+/*fin de la navbar style bro*/
+
+
+
+
+
+
+/*fin hero section*/
 body{
   background-color: #fff;
 }
+
 .ecits{
    font-family: "Poppins", sans-serif;
   font-weight: 500;
@@ -180,3 +290,62 @@ body{
   transition: 2s;
 }
 
+/*les cards de la deuxieme section*/
+.card-counter{
+    box-shadow: 2px 2px 10px #DADADA;
+    margin: 5px;
+    padding: 20px 10px;
+    background-color: #fff;
+    height: 100px;
+    border-radius: 5px;
+    transition: .3s linear all;
+  }
+
+  .card-counter:hover{
+    box-shadow: 4px 4px 20px #DADADA;
+    transition: .3s linear all;
+  }
+
+  .card-counter.primary{
+    background-color: #007bff;
+    color: #FFF;
+  }
+
+  .card-counter.danger{
+    background-color: #ef5350;
+    color: #FFF;
+  }  
+
+  .card-counter.success{
+    background-color: #66bb6a;
+    color: #FFF;
+  }  
+
+  .card-counter.info{
+    background-color: #26c6da;
+    color: #FFF;
+  }  
+
+  .card-counter i{
+    font-size: 5em;
+    opacity: 0.2;
+  }
+
+  .card-counter .count-numbers{
+    position: absolute;
+    right: 35px;
+    top: 20px;
+    font-size: 32px;
+    display: block;
+  }
+
+  .card-counter .count-name{
+    position: absolute;
+    right: 35px;
+    top: 65px;
+    font-style: italic;
+    text-transform: capitalize;
+    opacity: 0.5;
+    display: block;
+    font-size: 18px;
+  }

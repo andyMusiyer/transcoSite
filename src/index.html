@@ -8,143 +8,341 @@
   <link href="../bootstrap/css/bootstrap.min.css" rel="stylesheet">
   <link rel="stylesheet" href="responsive.css">
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="heroSection.css">
+  <link rel="stylesheet" href="horraires.css">
+  <link rel="stylesheet" href="cardSection.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
 </head>
  
 <body class="body">
   <!-- Navbar -->
   <header>
   </header>
-      <nav class="navbar navbar-light bg-light sticky-top">
-  <div class="container-fluid">
-    <a class="navbar-brand" href="#">
-      <img src="../assets/sectionPhoto.png" alt="" width="80" height="40" class="d-inline-block align-text-top">
-    </a>
-    <div>
-      <button onclick="Sombre()" type="" class="btnStyle bg-light text-dark">
-        <img src="../assets/moon-fill.svg" alt="" height="20px">
-      </button>
-      <button onclick="Clair()" type="button" class="btnStyle bg-light">
-        <img src="../assets/brightness-low-fill.svg" alt="" height="20px">
-      </button>
+  <nav class="navbar navbar-expand-lg sticky-top bg-white border-bottom" id="mainNav">
+    <div class="container-fluid px-4">
+        
+        <!-- Logo (début) -->
+        <a class="navbar-brand d-flex align-items-center gap-2 fw-bold text-dark" href="#">
+            <img src="../assets/sectionPhoto.png" alt="Logo" height="40">
+            <span class="d-none d-sm-inline fs-4"></span>
+        </a>
+
+        <!-- Bouton Hamburger -->
+        <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Contenu -->
+        <div class="collapse navbar-collapse" id="navbarContent">
+            
+            <!-- Liens (milieu - centrés avec mx-auto) -->
+            <ul class="navbar-nav mx-auto gap-lg-2">
+                <li class="nav-item">
+                    <a class="nav-link fw-medium px-3 py-2 rounded-3" href="#accueil">Accueil</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link fw-medium px-3 py-2 rounded-3" href="#apropos">À propos</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link fw-medium px-3 py-2 rounded-3" href="#lignes">lignes</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link fw-medium px-3 py-2 rounded-3" href="#contact">Contact</a>
+                </li>
+            </ul>
+
+            <!-- Bouton (fin) -->
+            <div class="mt-3 mt-lg-0">
+                <button class="btn btn-dark rounded-pill px-4 fw-semibold d-flex align-items-center gap-2">
+                    Commencer <i class="bi bi-arrow-right"></i>
+                </button>
+            </div>
+            
+        </div>
     </div>
-  </div>
 </nav>
 
-  <!-- Hero Section -->
- <section class="observe hero-section d-flex align-items-center justify-content-center text-center bg-light text-dark" style="height: 70vh;">
- <div class="px-4 py-5 my-5 text-center">
-    <img class="d-block mx-auto mb-4" src="../assets/sectionPhoto.png" alt="" width="100" height="50">
-    <div class="col-lg-6 mx-auto">
-      <p class="lead mb-4"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">Concevez et personnalisez rapidement des sites mobiles réactifs avec Bootstrap, la boîte à outils open source front-end la plus populaire au monde, qui comprend des variables et des mixins Sass, un système de grille réactif, de nombreux composants pré-intégrés et de puissants plugins JavaScript.</font></font></p>
-      <div class="d-grid gap-2 d-sm-flex justify-content-sm-center">
-        <button type="button" href ="#loginDiv"class="btn btn-primary btn-lg px-3 gap-3"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">commencer maintenant</font></font></button>
+<!-- Spacer pour compenser la navbar sticky -->
+<div class="mb-5" style="height: 1px;"></div>
 
+
+
+  <!-- Hero Section -->
+<!-- Hero Section -->
+<section id="accueil" class="hero-split">
+  <div class="container-fluid h-100">
+    <div class="row h-100 g-0">
+      
+      <!-- Div 1 : Texte centré -->
+      <div class="col-lg-6 d-flex align-items-center justify-content-center bg-light">
+        <div class="hero-content text-center px-5 py-5">
+          <h1 class="display-4 fw-bold mb-4 text-danger">
+            Se deplacer devient<br>
+            <span class="text-primary">simple et confortable</span>
+          </h1>
+          
+          <p class="lead mb-5 text-secondary px-lg-5">
+            Avec Transco Kinshasa, notre flotte moderne de bus est pensée pour répondre à vos besoins. 
+            Un transport fiable et accessible pour tous vos déplacements.
+          </p>
+          
+          <a href="#loginDiv" class="btn btn-hero btn-lg px-5 py-3 rounded-pill">
+            Commencer maintenant <i class="bi bi-arrow-right ms-2"></i>
+          </a>
+        </div>
       </div>
+
+      <!-- Div 2 : Image background pleine taille -->
+      <div class="col-lg-6 hero-image-side position-relative">
+        <!-- L'image est en background CSS -->
+      </div>
+      
     </div>
   </div>
 </section>
-<div class="container-fluid"> <div class="row"> <!-- Chaque enfant occupe 3 colonnes sur 12 (4x3 = 12) --> <div class="col-3 bg-primary child">
-  <div class="icon icon-shape icon-shape-primary rounded-circle me-2 me-md-0 mb-2">
-    <span class="far fa-grin-hearts"></span>
-</div>
-<span class="counter display-3 text-primary d-block">500</span>
-<span class="h5 text-gray">Happy people</span>
-</div>
- <div class="col-3 bg-success child"></div>
-  <div class="col-3 bg-warning child"></div>
-   <div class="col-3 bg-danger child"></div> 
-  </div> </div>
 
-  <section class="secVoid">
 
-  </section>
-  <section class="observe">
-   <div class="testimonial-slider">
-  <div id="carouselExampleControls" class="carousel carousel-dark">
-    <div class="container-fluid">
-      <div class="row">
-        <div class="col-md-2">
-          <div class="testimonial-title">
-            <i class="bi bi-quote display-1"></i>
-            <h2 class="fw-bold display-6">/*isaac modifie ici */</h2>
-          </div>
-          <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="prev">
-            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-            <span class="visually-hidden">recent</span>
-          </button>
-          <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="next">
-            <span class="carousel-control-next-icon" aria-hidden="true"></span>
-            <span class="visually-hidden">prochain</span>
-          </button>
+<!-- section des horraires -->
+
+<section id="lignes" class="lignes-section py-5">
+    <div class="container py-5">
+        <div class="row align-items-center g-5">
+            
+            <!-- Colonne gauche : Texte -->
+            <div class="col-lg-4 fade-in">
+                <span class="badge bg-primary bg-opacity-10 text-primary mb-3 px-3 py-2 rounded-pill text-uppercase fw-bold small">
+                    Itinéraires
+                </span>
+                <h2 class="display-5 fw-bold mb-4 section-title">Nos Lignes Populaires</h2>
+                <p class="text-muted mb-4 lead">
+                    Retrouvez les trajets les plus empruntés avec des fréquences optimisées et des correspondances fluides.
+                </p>
+                
+                <div class="d-flex gap-2 mb-4 flex-wrap">
+                    <span class="badge bg-primary bg-opacity-10 text-primary px-3 py-2">
+                        <i class="bi bi-wifi me-1"></i> WiFi
+                    </span>
+                    <span class="badge bg-success bg-opacity-10 text-success px-3 py-2">
+                        <i class="bi bi-snow me-1"></i> Clim
+                    </span>
+                    <span class="badge bg-info bg-opacity-10 text-info px-3 py-2">
+                        <i class="bi bi-usb-symbol me-1"></i> USB
+                    </span>
+                </div>
+                
+                <button class="btn btn-outline-primary rounded-pill px-4 fw-semibold">
+                    <i class="bi bi-map me-2"></i>Télécharger la carte
+                </button>
+            </div>
+
+            <!-- Colonne droite : Liste des routes -->
+            <div class="col-lg-8">
+                <div class="routes-list">
+                    
+                    <!-- Route 1 -->
+                    <div class="route-card" data-color="#0d6efd">
+                        <div class="d-flex justify-content-between align-items-center flex-wrap gap-3">
+                            <div class="d-flex align-items-center gap-4">
+                                <div class="route-number" style="color: #0d6efd;">42</div>
+                                <div class="route-info">
+                                    <h5 class="fw-bold mb-1">RP NGABA ↔ ZANDO</h5>
+                                    <small class="text-muted">
+                                        <i class="bi bi-clock me-1"></i> Fréquence: 10-30 min | 
+                                        <i class="bi bi-geo-alt me-1"></i> 12 arrêts
+                                    </small>
+                                </div>
+                            </div>
+                            <span class="badge bg-success bg-opacity-10 text-success border border-success border-opacity-20 px-3 py-2 rounded-pill">
+                                <i class="bi bi-check-circle-fill me-1"></i>populaire
+                            </span>
+                        </div>
+                    </div>
+
+                    <!-- Route 2 -->
+                    <div class="route-card" data-color="#9b59b6">
+                        <div class="d-flex justify-content-between align-items-center flex-wrap gap-3">
+                            <div class="d-flex align-items-center gap-4">
+                                <div class="route-number" style="color: #9b59b6;">15</div>
+                                <div class="route-info">
+                                    <h5 class="fw-bold mb-1">centre ville</h5>
+                                    <small class="text-muted">
+                                        <i class="bi bi-clock me-1"></i> Fréquence: 15 min | 
+                                        <i class="bi bi-lightning-charge me-1"></i> Direct
+                                    </small>
+                                </div>
+                            </div>
+                            <span class="badge bg-warning bg-opacity-10 text-warning border border-warning border-opacity-20 px-3 py-2 rounded-pill">
+                                <i class="bi bi-exclamation-triangle-fill me-1"></i>problemes de routes
+                            </span>
+                        </div>
+                    </div>
+
+                    <!-- Route 3 -->
+                    <div class="route-card" data-color="#e74c3c">
+                        <div class="d-flex justify-content-between align-items-center flex-wrap gap-3">
+                            <div class="d-flex align-items-center gap-4">
+                                <div class="route-number" style="color: #e74c3c;">A</div>
+                                <div class="route-info">
+                                    <h5 class="fw-bold mb-1">Métro Ligne A - Transversale</h5>
+                                    <small class="text-muted">
+                                        <i class="bi bi-clock me-1"></i> Fréquence: 2 min | 
+                                        <i class="bi bi-geo-alt me-1"></i> 18 stations
+                                    </small>
+                                </div>
+                            </div>
+                            <span class="badge bg-success bg-opacity-10 text-success border border-success border-opacity-20 px-3 py-2 rounded-pill">
+                                <i class="bi bi-check-circle-fill me-1"></i>Ponctuel
+                            </span>
+                        </div>
+                    </div>
+
+                    <!-- Route 4 -->
+                    <div class="route-card" data-color="#f39c12">
+                        <div class="d-flex justify-content-between align-items-center flex-wrap gap-3">
+                            <div class="d-flex align-items-center gap-4">
+                                <div class="route-number" style="color: #f39c12;">B</div>
+                                <div class="route-info">
+                                    <h5 class="fw-bold mb-1">Métro Ligne B - Circuit Est</h5>
+                                    <small class="text-muted">
+                                        <i class="bi bi-clock me-1"></i> Fréquence: 4 min | 
+                                        <i class="bi bi-geo-alt me-1"></i> 12 stations
+                                    </small>
+                                </div>
+                            </div>
+                            <span class="badge bg-success bg-opacity-10 text-success border border-success border-opacity-20 px-3 py-2 rounded-pill">
+                                <i class="bi bi-check-circle-fill me-1"></i>Ponctuel
+                            </span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
         </div>
-        <div class="col-md-8">
-          <div class="carousel-inner">
-            <div class="carousel-item active">
-              <div class="card">
-                <div class="img-wrapper"><img src="../assets/pp.jpg" class="d-block w-100" alt="..."> </div>
-                <div class="card-body">
-                  <h5 class="card-title">/*modifie ici isaac*/</h5>
-                  <i class="bi bi-star-fill text-warning pe-1"></i>
-                  <i class="bi bi-star-fill text-warning pe-1"></i>
-                  <i class="bi bi-star-fill text-warning pe-1"></i>
-                  <i class="bi bi-star-fill text-warning pe-1"></i>
-                  <i class="bi bi-star-fill text-warning pe-1"></i>
-                  <p class="card-text">/*modifie ici isaac*/</p>
-                </div>
-              </div>
+    </div>
+</section>
+
+<!--section avec des cartes -->
+<section id="actualites" class="news-section py-5">
+  <div class="container py-5">
+    
+    <!-- Header -->
+    <div class="text-center mb-5">
+      <span class="badge bg-primary bg-opacity-10 text-primary text-uppercase fw-bold px-3 py-2 rounded-pill mb-3">
+        Actualités
+      </span>
+      <h2 class="display-5 fw-bold section-title">Dernières Nouvelles</h2>
+    </div>
+
+    <!-- 4 Cards Cliquables -->
+    <div class="row g-4">
+      
+      <!-- Card 1 -->
+      <div class="col-lg-3 col-md-6">
+        <a href="nouBus.html" class="news-card-link">
+          <article class="news-card">
+            <div class="news-image-wrapper">
+              <div class="news-date">15 JAN</div>
+              <img src="../assets/sectionPhoto4.jpeg" alt="Bus électrique" class="news-img">
             </div>
-            <div class="carousel-item">
-              <div class="card">
-                <div class="img-wrapper"><img src="https://codingyaar.com/wp-content/uploads/headshot-2-scaled.jpg" class="d-block w-100" alt="..."> </div>
-                <div class="card-body">
-                  <h5 class="card-title">/*modifie ici isaac*/</h5>
-                  <p class="card-text">/*modifie ici isaac*/</p>
-                </div>
-              </div>
+            <div class="news-content">
+              <span class="badge bg-primary bg-opacity-10 text-primary mb-2">Innovation</span>
+              <h4 class="news-title">Nouvelle Flotte Électrique</h4>
+              <p class="news-text">Découvrez nos nouveaux bus électriques avec recharge rapide aux terminus.</p>
+              <span class="news-link">Lire la suite <i class="bi bi-arrow-right-short"></i></span>
             </div>
-            <div class="carousel-item">
-              <div class="card">
-                <div class="img-wrapper"><img src="https://codingyaar.com/wp-content/uploads/headshot-3-scaled.jpg" class="d-block w-100" alt="..."> </div>
-                <div class="card-body">
-                  <h5 class="card-title">/*modifie ici isaac*/</h5>
-                  <p class="card-text">/*modifie ici isaac*/</p>
-                </div>
-              </div>
-            </div>
-            <div class="carousel-item">
-              <div class="card">
-                <div class="img-wrapper"><img src="https://codingyaar.com/wp-content/uploads/headshot-4-scaled.jpg" class="d-block w-100" alt="..."> </div>
-                <div class="card-body">
-                  <h5 class="card-title">/*modifie ici isaac*/</h5>
-                  <p class="card-text"> /*modifie ici isaac*/</p>
-                </div>
-              </div>
-            </div>
-            <div class="carousel-item">
-              <div class="card">
-                <div class="img-wrapper"><img src="https://codingyaar.com/wp-content/uploads/headshot-5-scaled.jpg" class="d-block w-100" alt="..."> </div>
-                <div class="card-body">
-                  <h5 class="card-title">/*modifie ici isaac*/</h5>
-                  <p class="card-text">/*modifie ici isaac*/</p>
-                </div>
-              </div>
-            </div>
-            <div class="carousel-item">
-              <div class="card">
-                <div class="img-wrapper"><img src="https://codingyaar.com/wp-content/uploads/headshot-6-scaled.jpg" class="d-block w-100" alt="..."> </div>
-                <div class="card-body">
-                  <h5 class="card-title">/*modifie ici isaac*/</h5>
-                  <p class="card-text">/*modifie ici isaac*/</p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
+          </article>
+        </a>
       </div>
+
+      <!-- Card 2 -->
+      <div class="col-lg-3 col-md-6">
+        <a href="news-app-mobile.html" class="news-card-link">
+          <article class="news-card">
+            <div class="news-image-wrapper">
+              <div class="news-date">12 JAN</div>
+              <img src="https://images.unsplash.com/photo-1566220387688-1e26de09f31d?w=500&q=80" alt="App mobile" class="news-img">
+            </div>
+            <div class="news-content">
+              <span class="badge bg-success bg-opacity-10 text-success mb-2">Technologie</span>
+              <h4 class="news-title">App Mobile 3.0</h4>
+              <p class="news-text">Tracking GPS en temps réel et paiement sans contact disponible.</p>
+              <span class="news-link">Lire la suite <i class="bi bi-arrow-right-short"></i></span>
+            </div>
+          </article>
+        </a>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="col-lg-3 col-md-6">
+        <a href="news-service-nocturne.html" class="news-card-link">
+          <article class="news-card">
+            <div class="news-image-wrapper">
+              <div class="news-date">08 JAN</div>
+              <img src="https://images.unsplash.com/photo-1494515843206-f3117d3f51b7?w=500&q=80" alt="Service nocturne" class="news-img">
+            </div>
+            <div class="news-content">
+              <span class="badge bg-warning bg-opacity-10 text-warning mb-2">Service</span>
+              <h4 class="news-title">Extension Nocturne</h4>
+              <p class="news-text">Nouvelles lignes de nuit disponibles tous les week-ends jusqu'à 3h.</p>
+              <span class="news-link">Lire la suite <i class="bi bi-arrow-right-short"></i></span>
+            </div>
+          </article>
+        </a>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="col-lg-3 col-md-6">
+        <a href="news-nouvelle-station.html" class="news-card-link">
+          <article class="news-card">
+            <div class="news-image-wrapper">
+              <div class="news-date">05 JAN</div>
+              <img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?w=500&q=80" alt="Nouvelle station" class="news-img">
+            </div>
+            <div class="news-content">
+              <span class="badge bg-info bg-opacity-10 text-info mb-2">Infrastructure</span>
+              <h4 class="news-title">Nouvelle Station</h4>
+              <p class="news-text">Inauguration de la station moderne au centre-ville avec wifi gratuit.</p>
+              <span class="news-link">Lire la suite <i class="bi bi-arrow-right-short"></i></span>
+            </div>
+          </article>
+        </a>
+      </div>
+
     </div>
   </div>
-</div>
+</section>
 
+ <section>
+   <!-- Section À propos -->
+  <section id="apropos" class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-4">À propos</h2>
+      <p class="text-center">
+        TRANSCO TM est une société de transport moderne qui met à disposition des bus confortables et sécurisés pour faciliter vos déplacements quotidiens. Notre mission est de rendre le transport urbain plus accessible, fiable et agréable.
+
+      </p>
+    </div>
+  </section>
+
+  <!-- Section Services -->
+  <section id="services" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="text-center mb-4">Nos Services</h2>
+      <p class="text-center">
+        Nous proposons des lignes régulières dans toute la ville, des services de location pour événements, ainsi qu’un accompagnement personnalisé pour les entreprises. Notre flotte est entretenue régulièrement pour garantir sécurité et confort.
+      </p>
+    </div>
+  </section>
+
+  <!-- Section Contact -->
+  <section id="contact" class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-4">Contactez-nous</h2>
+      <p class="text-center">
+        Vous souhaitez en savoir plus sur nos services ou réserver un trajet ? N’hésitez pas à nous écrire ou à visiter nos bureaux.
+      </p>
+    </div>
+  </section>
  </section>
 
 
@@ -201,11 +399,12 @@
       </div>
     </div>
   </section>
-  <link rel="stylesheet" href="dashboard.html">dash</link>
-
+  
   <script src="index.js"></script>
   <script src="observer.js"></script>
   <script src="../bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="horraire.js"></script>
+  <script src="section.js"></script>
   
 </body>
 </html>
