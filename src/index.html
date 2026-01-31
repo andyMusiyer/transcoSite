@@ -8,8 +8,11 @@
   <link href="../bootstrap/css/bootstrap.min.css" rel="stylesheet">
   <link rel="stylesheet" href="responsive.css">
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="avisClient.css">
   <link rel="stylesheet" href="heroSection.css">
   <link rel="stylesheet" href="horraires.css">
+  <link rel="stylesheet" href="carteSectTarif.css">
+  <link rel="stylesheet" href="footer.css">
   <link rel="stylesheet" href="cardSection.css">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
 </head>
@@ -41,10 +44,10 @@
                     <a class="nav-link fw-medium px-3 py-2 rounded-3" href="#accueil">Accueil</a>
                 </li>
                 <li class="nav-item">
-                    <a class="nav-link fw-medium px-3 py-2 rounded-3" href="#apropos">À propos</a>
+                    <a class="nav-link fw-medium px-3 py-2 rounded-3" href="#lignes">lignes</a>
                 </li>
                 <li class="nav-item">
-                    <a class="nav-link fw-medium px-3 py-2 rounded-3" href="#lignes">lignes</a>
+                    <a class="nav-link fw-medium px-3 py-2 rounded-3" href="#carte">cartes</a>
                 </li>
                 <li class="nav-item">
                     <a class="nav-link fw-medium px-3 py-2 rounded-3" href="#contact">Contact</a>
@@ -53,9 +56,11 @@
 
             <!-- Bouton (fin) -->
             <div class="mt-3 mt-lg-0">
-                <button class="btn btn-dark rounded-pill px-4 fw-semibold d-flex align-items-center gap-2">
+                <a href="connexionpremier.html">
+                  <button class=" .btn-deco btn btn-dark rounded-pill px-4 fw-semibold d-flex align-items-center gap-2">
                     Commencer <i class="bi bi-arrow-right"></i>
                 </button>
+                </a>
             </div>
             
         </div>
@@ -221,6 +226,226 @@
     </div>
 </section>
 
+<!-- Section Carte Kinshasa -->
+<!-- Section Carte Kinshasa - Layout Split Full -->
+ 
+<section id="carte" class="kinshasa-map-full">
+  <div class="row g-0 h-100">
+    
+    <!-- Côté Gauche : Carte Full -->
+    <div class="col-lg-6 map-col">
+      <div class="map-wrapper position-relative h-100">
+        
+        <!-- Fond carte -->
+        <div class="map-bg h-100 w-100 position-relative" style="background: linear-gradient(135deg, #e0f2fe 0%, #f0f9ff 50%, #dbeafe 100%);">
+          
+          <!-- Fleuve Congo -->
+          <div class="fleuve position-absolute" style="left: 15%; top: 0; bottom: 0; width: 6px; background: linear-gradient(to bottom, #38bdf8, #0284c7); opacity: 0.4; border-radius: 3px;"></div>
+          
+          <!-- Routes principales SVG -->
+          <svg class="routes-overlay position-absolute w-100 h-100" viewBox="0 0 100 100" preserveAspectRatio="none">
+            <line x1="0" y1="50" x2="100" y2="50" stroke="#ef4444" stroke-width="0.5" stroke-dasharray="2,1" opacity="0.5"/>
+            <line x1="30" y1="0" x2="30" y2="100" stroke="#f59e0b" stroke-width="0.5" stroke-dasharray="2,1" opacity="0.5"/>
+            <line x1="0" y1="80" x2="100" y2="20" stroke="#10b981" stroke-width="0.5" stroke-dasharray="2,1" opacity="0.5"/>
+          </svg>
+
+          <!-- Points d'arrêts (positionnés en % pour responsive) -->
+          <div class="stop-marker" style="top: 12%; left: 40%;" data-stop="gare">
+            <div class="marker-pulse"></div>
+            <div class="marker-dot bg-danger"></div>
+            <span class="marker-label">Gare Centrale</span>
+          </div>
+
+          <div class="stop-marker" style="top: 48%; left: 35%;" data-stop="boulvard">
+            <div class="marker-pulse"></div>
+            <div class="marker-dot bg-primary"></div>
+            <span class="marker-label">30 Juin</span>
+          </div>
+
+          <div class="stop-marker" style="top: 52%; left: 60%;" data-stop="nation">
+            <div class="marker-pulse"></div>
+            <div class="marker-dot bg-warning"></div>
+            <span class="marker-label">Place Nation</span>
+          </div>
+
+          <div class="stop-marker" style="top: 78%; left: 22%;" data-stop="victoire">
+            <div class="marker-pulse"></div>
+            <div class="marker-dot bg-success"></div>
+            <span class="marker-label">Victoire</span>
+          </div>
+
+          <div class="stop-marker" style="top: 28%; left: 65%;" data-stop="kintambo">
+            <div class="marker-pulse"></div>
+            <div class="marker-dot bg-info"></div>
+            <span class="marker-label">Kintambo</span>
+          </div>
+
+          <div class="stop-marker" style="top: 82%; left: 55%;" data-stop="ngaba">
+            <div class="marker-pulse"></div>
+            <div class="marker-dot bg-secondary"></div>
+            <span class="marker-label">Ngaba</span>
+          </div>
+
+          <!-- Bus animés -->
+          <div class="live-bus" style="top: 46%; left: 20%;">
+            <div class="bus-badge bg-white text-primary">
+              <i class="bi bi-bus-front-fill"></i>
+              <span>L1</span>
+            </div>
+          </div>
+          
+          <div class="live-bus" style="top: 74%; left: 38%; animation-delay: -4s;">
+            <div class="bus-badge bg-white text-success">
+              <i class="bi bi-bus-front-fill"></i>
+              <span>L5</span>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Overlay titre carte -->
+        <div class="map-header position-absolute top-0 start-0 p-4 z-3">
+          <span class="badge bg-dark bg-opacity-50 text-white backdrop-blur">
+            <i class="bi bi-geo-alt-fill me-2"></i>Carte interactive
+          </span>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Côté Droite : Liste Arrêts Full -->
+    <div class="col-lg-6 stops-col">
+      <div class="stops-panel h-100 d-flex flex-column">
+        
+        <!-- Header fixe -->
+        <div class="stops-header p-4 border-bottom bg-white">
+          <span class="badge bg-primary bg-opacity-10 text-primary text-uppercase fw-bold px-3 py-2 rounded-pill mb-2">
+            Arrêts
+          </span>
+          <h2 class="display-6 fw-bold mb-0">Points populaires</h2>
+          <p class="text-muted mb-0 mt-2">Sélectionnez un arrêt pour voir les détails</p>
+        </div>
+
+        <!-- Liste scrollable -->
+        <div class="stops-list flex-grow-1 overflow-auto p-4">
+          
+          <div class="stop-item mb-3" data-target="gare">
+            <div class="stop-card-inner d-flex align-items-center gap-3 p-3 rounded-3 bg-light border border-2 border-transparent">
+              <div class="stop-icon bg-danger bg-opacity-10 text-danger rounded-3 flex-shrink-0">
+                <i class="bi bi-train-front fs-3"></i>
+              </div>
+              <div class="flex-grow-1">
+                <h5 class="fw-bold mb-1">Gare Centrale</h5>
+                <p class="mb-0 text-muted small">Ligne 1, 3, 8 • Terminus principal</p>
+                <div class="mt-2 d-flex gap-2">
+                  <span class="badge bg-success bg-opacity-10 text-success small">En service</span>
+                  <span class="badge bg-light text-dark small"><i class="bi bi-clock me-1"></i>5 min</span>
+                </div>
+              </div>
+              <i class="bi bi-chevron-right text-muted"></i>
+            </div>
+          </div>
+
+          <div class="stop-item mb-3" data-target="boulvard">
+            <div class="stop-card-inner d-flex align-items-center gap-3 p-3 rounded-3 bg-light border border-2 border-transparent">
+              <div class="stop-icon bg-primary bg-opacity-10 text-primary rounded-3 flex-shrink-0">
+                <i class="bi bi-shop fs-3"></i>
+              </div>
+              <div class="flex-grow-1">
+                <h5 class="fw-bold mb-1">Boulevard 30 Juin</h5>
+                <p class="mb-0 text-muted small">Ligne 1, 2, 5 • Zone commerciale</p>
+                <div class="mt-2 d-flex gap-2">
+                  <span class="badge bg-success bg-opacity-10 text-success small">En service</span>
+                  <span class="badge bg-light text-dark small"><i class="bi bi-clock me-1"></i>2 min</span>
+                </div>
+              </div>
+              <i class="bi bi-chevron-right text-muted"></i>
+            </div>
+          </div>
+
+          <div class="stop-item mb-3" data-target="nation">
+            <div class="stop-card-inner d-flex align-items-center gap-3 p-3 rounded-3 bg-light border border-2 border-transparent">
+              <div class="stop-icon bg-warning bg-opacity-10 text-warning rounded-3 flex-shrink-0">
+                <i class="bi bi-flag fs-3"></i>
+              </div>
+              <div class="flex-grow-1">
+                <h5 class="fw-bold mb-1">Place de la Nation</h5>
+                <p class="mb-0 text-muted small">Ligne 4, 7 • Centre administratif</p>
+                <div class="mt-2 d-flex gap-2">
+                  <span class="badge bg-warning bg-opacity-10 text-warning small">Flux dense</span>
+                  <span class="badge bg-light text-dark small"><i class="bi bi-clock me-1"></i>8 min</span>
+                </div>
+              </div>
+              <i class="bi bi-chevron-right text-muted"></i>
+            </div>
+          </div>
+
+          <div class="stop-item mb-3" data-target="victoire">
+            <div class="stop-card-inner d-flex align-items-center gap-3 p-3 rounded-3 bg-light border border-2 border-transparent">
+              <div class="stop-icon bg-success bg-opacity-10 text-success rounded-3 flex-shrink-0">
+                <i class="bi bi-circle-square fs-3"></i>
+              </div>
+              <div class="flex-grow-1">
+                <h5 class="fw-bold mb-1">Victoire (Rond-point)</h5>
+                <p class="mb-0 text-muted small">Ligne 5, 9, 12 • Carrefour majeur</p>
+                <div class="mt-2 d-flex gap-2">
+                  <span class="badge bg-success bg-opacity-10 text-success small">En service</span>
+                  <span class="badge bg-light text-dark small"><i class="bi bi-clock me-1"></i>3 min</span>
+                </div>
+              </div>
+              <i class="bi bi-chevron-right text-muted"></i>
+            </div>
+          </div>
+
+          <div class="stop-item mb-3" data-target="kintambo">
+            <div class="stop-card-inner d-flex align-items-center gap-3 p-3 rounded-3 bg-light border border-2 border-transparent">
+              <div class="stop-icon bg-info bg-opacity-10 text-info rounded-3 flex-shrink-0">
+                <i class="bi bi-building fs-3"></i>
+              </div>
+              <div class="flex-grow-1">
+                <h5 class="fw-bold mb-1">Kintambo</h5>
+                <p class="mb-0 text-muted small">Ligne 3, 6 • Quartier résidentiel</p>
+                <div class="mt-2 d-flex gap-2">
+                  <span class="badge bg-success bg-opacity-10 text-success small">En service</span>
+                  <span class="badge bg-light text-dark small"><i class="bi bi-clock me-1"></i>12 min</span>
+                </div>
+              </div>
+              <i class="bi bi-chevron-right text-muted"></i>
+            </div>
+          </div>
+
+          <div class="stop-item" data-target="ngaba">
+            <div class="stop-card-inner d-flex align-items-center gap-3 p-3 rounded-3 bg-light border border-2 border-transparent">
+              <div class="stop-icon bg-secondary bg-opacity-10 text-secondary rounded-3 flex-shrink-0">
+                <i class="bi bi-house-door fs-3"></i>
+              </div>
+              <div class="flex-grow-1">
+                <h5 class="fw-bold mb-1">Ngaba</h5>
+                <p class="mb-0 text-muted small">Ligne 8, 10 • Zone périphérique</p>
+                <div class="mt-2 d-flex gap-2">
+                  <span class="badge bg-secondary bg-opacity-10 text-secondary small">Planifié</span>
+                  <span class="badge bg-light text-dark small"><i class="bi bi-clock me-1"></i>15 min</span>
+                </div>
+              </div>
+              <i class="bi bi-chevron-right text-muted"></i>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Footer fixe -->
+        <div class="stops-footer p-4 border-top bg-white">
+          <a href="#" class="btn btn-dark w-100 rounded-pill fw-bold py-3">
+            <i class="bi bi-map-fill me-2"></i>Voir la carte complète
+          </a>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
 <!--section avec des cartes -->
 <section id="actualites" class="news-section py-5">
   <div class="container py-5">
@@ -312,41 +537,342 @@
   </div>
 </section>
 
- <section>
-   <!-- Section À propos -->
-  <section id="apropos" class="py-5">
-    <div class="container">
-      <h2 class="text-center mb-4">À propos</h2>
-      <p class="text-center">
-        TRANSCO TM est une société de transport moderne qui met à disposition des bus confortables et sécurisés pour faciliter vos déplacements quotidiens. Notre mission est de rendre le transport urbain plus accessible, fiable et agréable.
-
-      </p>
+<!-- Section Tarifs -->
+<section id="tarifs" class="pricing-section py-5">
+  <div class="container py-5">
+    <div class="text-center mb-5">
+      <span class="badge bg-primary bg-opacity-10 text-primary text-uppercase fw-bold px-3 py-2 rounded-pill mb-3">
+        Tarification
+      </span>
+      <h2 class="display-5 fw-bold section-title">Choisissez Votre Forfait</h2>
+      <p class="text-muted lead mb-0">Des solutions adaptées à tous les besoins</p>
     </div>
-  </section>
 
-  <!-- Section Services -->
-  <section id="services" class="py-5 bg-light">
-    <div class="container">
-      <h2 class="text-center mb-4">Nos Services</h2>
-      <p class="text-center">
-        Nous proposons des lignes régulières dans toute la ville, des services de location pour événements, ainsi qu’un accompagnement personnalisé pour les entreprises. Notre flotte est entretenue régulièrement pour garantir sécurité et confort.
-      </p>
+    <div class="row g-4 align-items-center justify-content-center">
+      
+      <!-- Carte 1 : Occasionnel -->
+      <div class="col-md-4">
+        <div class="pricing-card h-100">
+          <div class="pricing-header bg-white border-bottom p-4 text-center">
+            <h4 class="fw-bold text-dark mb-2">Occasionnel</h4>
+            <p class="text-muted small mb-0">Pour les voyageurs ponctuels</p>
+          </div>
+          <div class="p-4 text-center">
+            <div class="price-wrapper mb-4">
+              <span class="currency">$</span>
+              <span class="price">1.90</span>
+              <span class="period text-muted">/ trajet</span>
+            </div>
+            
+            <ul class="list-unstyled text-start mb-4">
+              <li class="mb-3 d-flex align-items-center gap-2">
+                <i class="bi bi-check-circle-fill text-success"></i>
+                <span>Validité 1h30</span>
+              </li>
+              <li class="mb-3 d-flex align-items-center gap-2">
+                <i class="bi bi-check-circle-fill text-success"></i>
+                <span>Correspondances incluses</span>
+              </li>
+              <li class="mb-3 d-flex align-items-center gap-2">
+                <i class="bi bi-check-circle-fill text-success"></i>
+                <span>Tous modes de transport</span>
+              </li>
+              <li class="mb-3 d-flex align-items-center gap-2 text-muted">
+                <i class="bi bi-x-circle-fill text-danger opacity-25"></i>
+                <span>Accès Vélib'</span>
+              </li>
+            </ul>
+            
+            <button class="btn btn-outline-dark w-100 rounded-pill fw-bold py-3">
+              Acheter un ticket
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Carte 2 : Mensuel (Populaire) -->
+      <div class="col-md-4">
+        <div class="pricing-card featured h-100 position-relative">
+          <div class="badge-popular">Populaire</div>
+          <div class="pricing-header bg-primary text-white p-4 text-center position-relative overflow-hidden">
+            <div class="position-relative z-1">
+              <h4 class="fw-bold mb-2">Abonnement</h4>
+              <p class="opacity-75 small mb-0">Pour les usagers réguliers</p>
+            </div>
+            <div class="header-bg"></div>
+          </div>
+          <div class="p-4 text-center">
+            <div class="price-wrapper mb-4 text-primary">
+              <span class="currency">$</span>
+              <span class="price">49.90</span>
+              <span class="period text-muted">/ mois</span>
+            </div>
+            
+            <ul class="list-unstyled text-start mb-4">
+              <li class="mb-3 d-flex align-items-center gap-2">
+                <i class="bi bi-check-circle-fill text-success"></i>
+                <span class="fw-semibold">Illimité 24/7</span>
+              </li>
+              <li class="mb-3 d-flex align-items-center gap-2">
+                <i class="bi bi-check-circle-fill text-success"></i>
+                <span>Tous modes de transport</span>
+              </li>
+              <li class="mb-3 d-flex align-items-center gap-2">
+                <i class="bi bi-check-circle-fill text-success"></i>
+                <span>Vélos inclus (30min)</span>
+              </li>
+              <li class="mb-3 d-flex align-items-center gap-2">
+                <i class="bi bi-check-circle-fill text-success"></i>
+                <span>Invitations mensuelles</span>
+              </li>
+            </ul>
+            
+            <button class="btn btn-primary w-100 rounded-pill fw-bold py-3 btn-glow">
+              Souscrire maintenant
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Carte 3 : Étudiant/Senior -->
+      <div class="col-md-4">
+        <div class="pricing-card h-100">
+          <div class="pricing-header bg-white border-bottom p-4 text-center">
+            <h4 class="fw-bold text-dark mb-2">Étudiant/Senior</h4>
+            <p class="text-muted small mb-0">Tarifs réduits</p>
+          </div>
+          <div class="p-4 text-center">
+            <div class="price-wrapper mb-4">
+              <span class="currency">$</span>
+              <span class="price">29.90</span>
+              <span class="period text-muted">/ mois</span>
+            </div>
+            
+            <ul class="list-unstyled text-start mb-4">
+              <li class="mb-3 d-flex align-items-center gap-2">
+                <i class="bi bi-check-circle-fill text-success"></i>
+                <span>Illimité 24/7</span>
+              </li>
+              <li class="mb-3 d-flex align-items-center gap-2">
+                <i class="bi bi-check-circle-fill text-success"></i>
+                <span>Tous modes de transport</span>
+              </li>
+              <li class="mb-3 d-flex align-items-center gap-2">
+                <i class="bi bi-check-circle-fill text-success"></i>
+                <span>Justificatif requis</span>
+              </li>
+              <li class="mb-3 d-flex align-items-center gap-2">
+                <i class="bi bi-check-circle-fill text-success"></i>
+                <span>Offres partenaires</span>
+              </li>
+            </ul>
+            
+            <button class="btn btn-outline-dark w-100 rounded-pill fw-bold py-3">
+              Voir les conditions
+            </button>
+          </div>
+        </div>
+      </div>
+
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- Section Contact -->
-  <section id="contact" class="py-5">
-    <div class="container">
-      <h2 class="text-center mb-4">Contactez-nous</h2>
-      <p class="text-center">
-        Vous souhaitez en savoir plus sur nos services ou réserver un trajet ? N’hésitez pas à nous écrire ou à visiter nos bureaux.
-      </p>
+
+<!-- les avis clients -->
+<!-- Section Avis Clients -->
+<section class="testimonials-section py-5 bg-light">
+  <div class="container py-5">
+    
+    <!-- Header -->
+    <div class="text-center mb-5">
+      <span class="badge bg-primary bg-opacity-10 text-primary text-uppercase fw-bold px-3 py-2 rounded-pill mb-3">
+        <i class="bi bi-stars me-2"></i>Témoignages
+      </span>
+      <h2 class="display-5 fw-bold section-title">Ils Nous Font Confiance</h2>
+      <p class="text-muted lead">Ce que nos voyageurs pensent de nous</p>
     </div>
-  </section>
- </section>
 
+    <!-- Grille des avis -->
+    <div class="row g-4 justify-content-center">
+      
+      <!-- Avis 1 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="testimonial-card h-100">
+          <div class="stars mb-3">
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+          </div>
+          <p class="testimonial-text mb-4">
+            "Application fantastique ! Je peux voir exactement quand arrive mon bus et même payer en ligne. Un gain de temps énorme pour mes trajets quotidiens."
+          </p>
+          <div class="d-flex align-items-center gap-3">
+            <div class="avatar bg-primary text-white rounded-circle d-flex align-items-center justify-content-center fw-bold fs-5">
+              ML
+            </div>
+            <div>
+              <h6 class="fw-bold mb-0">Marie L.</h6>
+              <small class="text-muted">Étudiante</small>
+            </div>
+          </div>
+        </div>
+      </div>
 
+      <!-- Avis 2 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="testimonial-card h-100">
+          <div class="stars mb-3">
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-half"></i>
+            <i class="bi bi-star-half"></i>
+          </div>
+          <p class="testimonial-text mb-4">
+            "Les bus sont propres, ponctuels et les chauffeurs sont très professionnels. Le meilleur réseau de transport de la région, je recommande vivement !"
+          </p>
+          <div class="d-flex align-items-center gap-3">
+            <div class="avatar bg-success text-white rounded-circle d-flex align-items-center justify-content-center fw-bold fs-5">
+              PB
+            </div>
+            <div>
+              <h6 class="fw-bold mb-0">Pierre B.</h6>
+              <small class="text-muted">Comptable</small>
+            </div>
+          </div>
+        </div>
+      </div>
 
+      <!-- Avis 3 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="testimonial-card h-100">
+          <div class="stars mb-3">
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+          </div>
+          <p class="testimonial-text mb-4">
+            "Le service PMR est excellent. Réservation facile et chauffeurs très aidants. Cela change la vie pour mes déplacements médicaux réguliers."
+          </p>
+          <div class="d-flex align-items-center gap-3">
+            <div class="avatar bg-warning text-white rounded-circle d-flex align-items-center justify-content-center fw-bold fs-5">
+              SM
+            </div>
+            <div>
+              <h6 class="fw-bold mb-0">Sophie M.</h6>
+              <small class="text-muted">Retraitée</small>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Section Contact -->
+<!-- Section Contact -->
+<section id="contact" class="contact-section py-5 bg-light">
+  <div class="container py-5">
+    
+    <div class="text-center mb-5">
+      <span class="badge bg-primary bg-opacity-10 text-primary text-uppercase fw-bold px-3 py-2 rounded-pill mb-3">
+        Contact
+      </span>
+      <h2 class="display-5 fw-bold section-title">Une Question ?</h2>
+      <p class="text-muted lead">Notre équipe est disponible 7j/7 pour vous accompagner</p>
+    </div>
+
+    <div class="row g-4 align-items-stretch">
+      
+      <!-- Infos -->
+      <div class="col-lg-5">
+        <div class="contact-info-card h-100">
+          
+          <div class="info-item mb-4">
+            <div class="info-icon bg-primary bg-opacity-10 text-primary">
+              <i class="bi bi-geo-alt-fill fs-4"></i>
+            </div>
+            <div>
+              <h5 class="fw-bold mb-1">Siège Social</h5>
+              <p class="text-muted mb-0">123 Avenue des Transports<br>75001 Paris, France</p>
+            </div>
+          </div>
+
+          <div class="info-item mb-4">
+            <div class="info-icon bg-success bg-opacity-10 text-success">
+              <i class="bi bi-telephone-fill fs-4"></i>
+            </div>
+            <div>
+              <h5 class="fw-bold mb-1">Téléphone</h5>
+              <p class="text-muted mb-0">0 800 123 456<br><small class="text-success">Appel gratuit</small></p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon bg-info bg-opacity-10 text-info">
+              <i class="bi bi-envelope-fill fs-4"></i>
+            </div>
+            <div>
+              <h5 class="fw-bold mb-1">Email</h5>
+              <p class="text-muted mb-0">contact@metrobus.fr<br>support@metrobus.fr</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Formulaire -->
+      <div class="col-lg-7">
+        <div class="contact-form-card h-100">
+          <form>
+            <div class="row g-3">
+              
+              <div class="col-md-6">
+                <label class="form-label fw-semibold small text-muted">Nom</label>
+                <input type="text" class="form-control form-control-lg border-2" placeholder="Votre nom" required>
+              </div>
+
+              <div class="col-md-6">
+                <label class="form-label fw-semibold small text-muted">Email</label>
+                <input type="email" class="form-control form-control-lg border-2" placeholder="votre@email.com" required>
+              </div>
+
+              <div class="col-12">
+                <label class="form-label fw-semibold small text-muted">Sujet</label>
+                <select class="form-select form-select-lg border-2" required>
+                  <option value="" selected disabled>Sélectionnez un sujet</option>
+                  <option value="info">Information tarifs</option>
+                  <option value="reclamation">Réclamation</option>
+                  <option value="partenariat">Partenariat</option>
+                  <option value="autre">Autre</option>
+                </select>
+              </div>
+
+              <div class="col-12">
+                <label class="form-label fw-semibold small text-muted">Message</label>
+                <textarea class="form-control border-2" rows="4" placeholder="Votre message..." required></textarea>
+              </div>
+
+              <div class="col-12 mt-4" >
+                <button type="button" class="btn btn-dark btn-lg w-100 rounded-pill fw-bold py-3" onclick="window.location.href='connexion.html'">
+                  Envoyer le message <i class="bi bi-send-fill ms-2"></i>
+                </button>
+              </div>
+
+            </div>
+          </form>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
 
   <!-- Cards Section 
   <section class="container my-5">
@@ -384,21 +910,91 @@
   </section>
 -->
 
-  <section class="container loginSection"> 
-    <div class="loginDiv" id="loginDiv" style="background-color: white; border-radius: 10px; overflow: hidden;">
-      <div class="row g-0">
-        <!-- Left Column: Image -->
-        <div class="col-md-6 d-flex align-items-center justify-content-center p-4">
-          <img src="../assets/sectionPhoto.png" alt="Login Image" class="img-fluid" style="max-width: 100%; border-radius: 10px;">
-        </div>
-        <!-- Right Column: Buttons -->
-        <div class="col-md-6 d-flex align-items-center justify-content-center flex-column gap-3 p-4">
-          <a href="connexion.html" class="btn btn-light" style="background-color: #ADD8E6; color: white; border-radius: 25px; padding: 10px 30px; font-weight: 500; border: none;">Connexion</a>
-          <a href="connexionpremier.html" class="btn btn-light" style="background-color: #08b3ec; color: white; border-radius: 25px; padding: 10px 30px; font-weight: 500; border: none;">S'inscrire</a>
+ 
+  <!-- Footer -->
+<footer class="footer-section">
+  <div class="container">
+    
+    <div class="row g-5 pb-5 mb-5 border-bottom border-secondary border-opacity-25">
+      
+      <!-- Colonne 1 : Logo & Description -->
+      <div class="col-lg-4 col-md-6">
+        <a href="index.html" class="footer-brand d-inline-flex align-items-center gap-2 mb-4 text-decoration-none">
+           <img src="../assets/sectionPhoto.png" alt="" srcset="" height="50px" width="80px">
+        </a>
+        <p class="text-white-50 mb-4" style="line-height: 1.8;">
+          La mobilité urbaine de demain, dès aujourd'hui. Un service public moderne, écologique et accessible à tous les habitants de Kinshasa.
+        </p>
+        <div class="social-links">
+          <a href="#" class="social-icon" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="social-icon" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+          <a href="#" class="social-icon" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+          <a href="#" class="social-icon" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
         </div>
       </div>
+
+      <!-- Colonne 2 : Liens Rapides -->
+      <div class="col-lg-2 col-md-6">
+        <h5 class="text-white fw-bold mb-4">Liens Rapides</h5>
+        <ul class="list-unstyled footer-links">
+          <li class="mb-3"><a href="#" class="text-white-50 text-decoration-none hover-white">Horaires</a></li>
+          <li class="mb-3"><a href="#" class="text-white-50 text-decoration-none hover-white">Plans</a></li>
+          <li class="mb-3"><a href="#" class="text-white-50 text-decoration-none hover-white">Tarifs</a></li>
+          <li class="mb-3"><a href="#" class="text-white-50 text-decoration-none hover-white">Accessibilité</a></li>
+        </ul>
+      </div>
+
+      <!-- Colonne 3 : Services -->
+      <div class="col-lg-2 col-md-6">
+        <h5 class="text-white fw-bold mb-4">Services</h5>
+        <ul class="list-unstyled footer-links">
+          <li class="mb-3"><a href="#" class="text-white-50 text-decoration-none hover-white">Objets trouvés</a></li>
+          <li class="mb-3"><a href="#" class="text-white-50 text-decoration-none hover-white">Accessibilité PMR</a></li>
+          <li class="mb-3"><a href="#" class="text-white-50 text-decoration-none hover-white">Vélos en libre</a></li>
+          <li class="mb-3"><a href="#" class="text-white-50 text-decoration-none hover-white">Espace Pro</a></li>
+        </ul>
+      </div>
+
+      <!-- Colonne 4 : Newsletter -->
+      <div class="col-lg-4 col-md-6">
+        <h5 class="text-white fw-bold mb-4">Newsletter</h5>
+        <p class="text-white-50 small mb-4">Recevez les infos trafic et les offres spéciales directement dans votre boîte mail.</p>
+        
+        <form class="newsletter-form">
+          <div class="input-group mb-3">
+            <input type="email" class="form-control border-0 bg-white bg-opacity-10 text-white placeholder-white-50" 
+                   placeholder="Votre email" required style="height: 48px;">
+            <button class="btn btn-primary px-4 fw-bold" type="submit" style="border-radius: 0 12px 12px 0;">
+              <i class="bi bi-send-fill"></i>
+            </button>
+          </div>
+          <div class="form-check">
+            <input class="form-check-input bg-white bg-opacity-10 border-0" type="checkbox" id="rgpd" required>
+            <label class="form-check-label text-white-50 small" for="rgpd">
+              J'accepte la politique de confidentialité
+            </label>
+          </div>
+        </form>
+      </div>
+
     </div>
-  </section>
+
+    <!-- Copyright -->
+    <div class="row align-items-center">
+      <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+        <p class="mb-0 text-white-50 small">
+          &copy; 2026 TRANSCO TM. Tous droits réservés.
+        </p>
+      </div>
+      <div class="col-md-6 text-center text-md-end">
+        <a href="#" class="text-white-50 small text-decoration-none me-3 hover-white">Mentions légales</a>
+        <a href="#" class="text-white-50 small text-decoration-none me-3 hover-white">CGU</a>
+        <a href="#" class="text-white-50 small text-decoration-none hover-white">Cookies</a>
+      </div>
+    </div>
+
+  </div>
+</footer>
   
   <script src="index.js"></script>
   <script src="observer.js"></script>

@@ -349,3 +349,113 @@ body{
     display: block;
     font-size: 18px;
   }
+
+
+  /*div transition*/
+
+  /* ========================================
+   TRANSITIONS ENTRE SECTIONS
+   ======================================== */
+
+/* 1. VAGUE (Wave) - Classique et élégant */
+.section-wave {
+  width: 100%;
+  height: 120px;
+  color: #ffffff; /* Changez cette couleur selon la section suivante */
+  overflow: hidden;
+  line-height: 0;
+  transform: translateY(1px); /* Évite le gap de 1px */
+}
+
+.section-wave svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+/* Variantes de couleur (alternez selon vos sections) */
+.wave-white { color: #ffffff; }
+.wave-light { color: #f8fafc; }
+.wave-primary { color: #f0f9ff; }
+.wave-dark { color: #1e293b; }
+
+/* Orientation */
+.transition-bottom {
+  transform: rotate(180deg) translateY(1px);
+}
+.flip-horizontal {
+  transform: scaleX(-1) translateY(1px);
+}
+
+/* 2. DIAGONALE - Moderne et dynamique */
+.section-diagonal {
+  position: relative;
+  height: 100px;
+  overflow: hidden;
+}
+
+.diagonal-fill {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: #ffffff; /* Couleur de la section suivante */
+  clip-path: polygon(0 100%, 100% 0, 100% 100%, 0 100%);
+}
+
+/* Variante diagonale inversée */
+.diagonal-flip {
+  clip-path: polygon(0 0, 100% 100%, 100% 100%, 0 100%);
+}
+
+/* 3. FADE / DÉGRADÉ - Doux et subtil */
+.section-fade {
+  height: 100px;
+  background: linear-gradient(to bottom, transparent 0%, #f8fafc 100%);
+  /* Changez #f8fafc par la couleur de la section suivante */
+}
+
+/* Fade inverse (pour section sombre -> claire) */
+.section-fade-reverse {
+  background: linear-gradient(to bottom, #f8fafc 0%, transparent 100%);
+}
+
+/* 4. SÉPARATEUR AVEC MOTIF (Points/lignes) */
+.section-divider {
+  height: 60px;
+  background-image: radial-gradient(circle, #cbd5e1 1px, transparent 1px);
+  background-size: 20px 20px;
+  background-position: center;
+  opacity: 0.3;
+}
+
+/* ========================================
+   ANIMATION FLUIDE (Optionnel)
+   ======================================== */
+
+@media (prefers-reduced-motion: no-preference) {
+  .section-wave svg {
+    animation: wave-float 8s ease-in-out infinite alternate;
+  }
+  
+  @keyframes wave-float {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-20px); }
+  }
+}
+
+/* ========================================
+   RESPONSIVE
+   ======================================== */
+
+@media (max-width: 768px) {
+  .section-wave {
+    height: 60px;
+  }
+  
+  .section-diagonal,
+  .section-fade {
+    height: 50px;
+  }
+}
