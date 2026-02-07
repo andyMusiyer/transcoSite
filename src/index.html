@@ -18,6 +18,7 @@
 </head>
  
 <body class="body">
+  
   <!-- Navbar -->
   <header>
   </header>
@@ -579,140 +580,65 @@
 </section>
 
 <!-- Section Tarifs -->
-<section id="tarifs" class="pricing-section py-5">
-  <div class="container py-5">
+<section class="py-5 bg-light">
+  <div class="container">
+    
+    <!-- Header -->
     <div class="text-center mb-5">
-      <span class="badge bg-primary bg-opacity-10 text-primary text-uppercase fw-bold px-3 py-2 rounded-pill mb-3">
-        Tarification
-      </span>
-      <h2 class="display-5 fw-bold section-title">Choisissez Votre Forfait</h2>
-      <p class="text-muted lead mb-0">Des solutions adaptées à tous les besoins</p>
+      <h2 class="fw-bold display-6">Nos Tarifs</h2>
+      <p class="text-secondary">Choisissez ce qui vous convient</p>
     </div>
 
-    <div class="row g-4 align-items-center justify-content-center">
+    <!-- Cards -->
+    <div class="row g-4 justify-content-center">
       
-      <!-- Carte 1 : Occasionnel -->
+      <!-- Basic -->
       <div class="col-md-4">
-        <div class="pricing-card h-100">
-          <div class="pricing-header bg-white border-bottom p-4 text-center">
-            <h4 class="fw-bold text-dark mb-2">Occasionnel</h4>
-            <p class="text-muted small mb-0">Pour les voyageurs ponctuels</p>
-          </div>
-          <div class="p-4 text-center">
-            <div class="price-wrapper mb-4">
-              <span class="currency">fc</span>
-              <span class="price">1.90</span>
-              <span class="period text-muted">/ trajet</span>
-            </div>
-            
-            <ul class="list-unstyled text-start mb-4">
-              <li class="mb-3 d-flex align-items-center gap-2">
-                <i class="bi bi-check-circle-fill text-success"></i>
-                <span>Validité 1h30</span>
-              </li>
-              <li class="mb-3 d-flex align-items-center gap-2">
-                <i class="bi bi-check-circle-fill text-success"></i>
-                <span>Correspondances incluses</span>
-              </li>
-              <li class="mb-3 d-flex align-items-center gap-2">
-                <i class="bi bi-check-circle-fill text-success"></i>
-                <span>Tous modes de transport</span>
-              </li>
-              <li class="mb-3 d-flex align-items-center gap-2 text-muted">
-                <i class="bi bi-x-circle-fill text-danger opacity-25"></i>
-                <span>Accès Vélib'</span>
-              </li>
+        <div class="card h-100 border-0 shadow-sm">
+          <div class="card-body p-4 text-center">
+            <h5 class="text-secondary fw-semibold mb-3">Basic</h5>
+            <h3 class="display-5 fw-bold mb-4">500 <small class="fs-6 text-secondary">fc</small></h3>
+            <ul class="list-unstyled mb-4 text-start">
+              <li class="mb-2"><i class="bi bi-check text-success me-2"></i>1 trajet</li>
+              <li class="mb-2"><i class="bi bi-check text-success me-2"></i>24h validité</li>
+              <li class="mb-2 text-secondary"><i class="bi bi-x me-2"></i>Non partageable</li>
             </ul>
-            
-            <a href="connexionpremier.html">
-              <button class="btn btn-outline-dark w-100 rounded-pill fw-bold py-3">
-              Acheter un ticket
-            </button>
-            </a>
+            <a href="connexionpremier.html" class="btn btn-outline-dark w-100 rounded-pill">Choisir</a>
           </div>
         </div>
       </div>
 
-      <!-- Carte 2 : Mensuel (Populaire) -->
+      <!-- Pro (featured) -->
       <div class="col-md-4">
-        <div class="pricing-card featured h-100 position-relative">
-          <div class="badge-popular">Populaire</div>
-          <div class="pricing-header bg-primary text-white p-4 text-center position-relative overflow-hidden">
-            <div class="position-relative z-1">
-              <h4 class="fw-bold mb-2">Abonnement</h4>
-              <p class="opacity-75 small mb-0">Pour les usagers réguliers</p>
-            </div>
-            <div class="header-bg"></div>
+        <div class="card h-100 border-primary border-2 shadow">
+          <div class="card-header bg-primary text-white text-center py-2">
+            <small class="fw-bold">POPULAIRE</small>
           </div>
-          <div class="p-4 text-center">
-            <div class="price-wrapper mb-4 text-primary">
-              <span class="currency">fc</span>
-              <span class="price">49.90</span>
-              <span class="period text-muted">/ mois</span>
-            </div>
-            
-            <ul class="list-unstyled text-start mb-4">
-              <li class="mb-3 d-flex align-items-center gap-2">
-                <i class="bi bi-check-circle-fill text-success"></i>
-                <span class="fw-semibold">Illimité 24/7</span>
-              </li>
-              <li class="mb-3 d-flex align-items-center gap-2">
-                <i class="bi bi-check-circle-fill text-success"></i>
-                <span>Tous modes de transport</span>
-              </li>
-              <li class="mb-3 d-flex align-items-center gap-2">
-                <i class="bi bi-check-circle-fill text-success"></i>
-                <span>Vélos inclus (30min)</span>
-              </li>
-              <li class="mb-3 d-flex align-items-center gap-2">
-                <i class="bi bi-check-circle-fill text-success"></i>
-                <span>Invitations mensuelles</span>
-              </li>
+          <div class="card-body p-4 text-center">
+            <h5 class="text-primary fw-semibold mb-3">Pro</h5>
+            <h3 class="display-5 fw-bold text-primary mb-4">20k <small class="fs-6 text-secondary">fc/mois</small></h3>
+            <ul class="list-unstyled mb-4 text-start">
+              <li class="mb-2"><i class="bi bi-check text-success me-2"></i>Illimité</li>
+              <li class="mb-2"><i class="bi bi-check text-success me-2"></i>50 jetons</li>
+              <li class="mb-2"><i class="bi bi-check text-success me-2"></i>Partageable</li>
             </ul>
-            
-            <button class="btn btn-primary w-100 rounded-pill fw-bold py-3 btn-glow">
-              Souscrire maintenant
-            </button>
+            <a href="connexionpremier.html" class="btn btn-primary w-100 rounded-pill">Choisir</a>
           </div>
         </div>
       </div>
 
-      <!-- Carte 3 : Étudiant/Senior -->
+      <!-- Student -->
       <div class="col-md-4">
-        <div class="pricing-card h-100">
-          <div class="pricing-header bg-white border-bottom p-4 text-center">
-            <h4 class="fw-bold text-dark mb-2">Étudiant/Senior</h4>
-            <p class="text-muted small mb-0">Tarifs réduits</p>
-          </div>
-          <div class="p-4 text-center">
-            <div class="price-wrapper mb-4">
-              <span class="currency">fc</span>
-              <span class="price">29.90</span>
-              <span class="period text-muted">/ mois</span>
-            </div>
-            
-            <ul class="list-unstyled text-start mb-4">
-              <li class="mb-3 d-flex align-items-center gap-2">
-                <i class="bi bi-check-circle-fill text-success"></i>
-                <span>Illimité 24/7</span>
-              </li>
-              <li class="mb-3 d-flex align-items-center gap-2">
-                <i class="bi bi-check-circle-fill text-success"></i>
-                <span>Tous modes de transport</span>
-              </li>
-              <li class="mb-3 d-flex align-items-center gap-2">
-                <i class="bi bi-check-circle-fill text-success"></i>
-                <span>Justificatif requis</span>
-              </li>
-              <li class="mb-3 d-flex align-items-center gap-2">
-                <i class="bi bi-check-circle-fill text-success"></i>
-                <span>Offres partenaires</span>
-              </li>
+        <div class="card h-100 border-0 shadow-sm">
+          <div class="card-body p-4 text-center">
+            <h5 class="text-secondary fw-semibold mb-3">Étudiant</h5>
+            <h3 class="display-5 fw-bold mb-4">15k <small class="fs-6 text-secondary">fc/mois</small></h3>
+            <ul class="list-unstyled mb-4 text-start">
+              <li class="mb-2"><i class="bi bi-check text-success me-2"></i>Illimité</li>
+              <li class="mb-2"><i class="bi bi-check text-success me-2"></i>20 jetons</li>
+              <li class="mb-2 text-secondary"><i class="bi bi-x me-2"></i>Solo</li>
             </ul>
-            
-            <button class="btn btn-outline-dark w-100 rounded-pill fw-bold py-3">
-              Voir les conditions
-            </button>
+            <a href="connexionpremier.html" class="btn btn-outline-dark w-100 rounded-pill">Choisir</a>
           </div>
         </div>
       </div>

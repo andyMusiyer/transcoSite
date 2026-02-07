@@ -270,54 +270,203 @@
                     Nos abonnés affluent à grand nombre sur nos arrêts de bus et nous sommes actuellement fière de vous présenter la liste complète des lieux les plus populaires de nos services à kinshasa:
                 </p>
 
-                <ul class="article-list mb-5">
-                    <li><i class="bi bi-check-circle-fill text-success me-2"></i>Echangeur</li>
-                    <li><i class="bi bi-check-circle-fill text-success me-2"></i>Boulevard du 30 Juin </li>
-                    <li><i class="bi bi-check-circle-fill text-success me-2"></i>Triomphal</li>
-                    <li><i class="bi bi-check-circle-fill text-success me-2"></i>Marché de la Liberté</li>
-                    <li><i class="bi bi-check-circle-fill text-success me-2"></i>Musée National de Kinshasa </li>
-                    <li><i class="bi bi-check-circle-fill text-success me-2"></i>Stade des Martyrs</li>
-                    <li><i class="bi bi-check-circle-fill text-success me-2"></i>Jardin Zoologique de Kishasa </li>
-                    <li><i class="bi bi-check-circle-fill text-success me-2"></i>Gare Centrale</li>
-
-                </ul>
+                
+                
 
                 <!-- Gallery -->
-                <div class="article-gallery row g-3 mb-5">
-                    <div class="col-md-6">
-                        <img src="../assets/échangeurTopView.jpg" alt="Intérieur bus" class="img-fluid rounded-4 shadow-sm">
-                    </div>
-                    <div class="col-md-6">
-                        <img src="../assets/sectionPhoto5.jpg" alt="Bus extérieur" class="img-fluid rounded-4 shadow-sm">
-                    </div>
-                   
-                </div>
+               
 
                 <p class="article-text">
                 </p>
 
-                <!-- Info Box -->
-                <div class="info-box bg-light rounded-4 p-4 my-5 border-start border-4 border-success">
-                    <h5 class="fw-bold mb-3"><i class="bi bi-info-circle-fill text-success me-2"></i>Chiffres clés</h5>
-                    <div class="row g-3">
-                        <div class="col-md-4 text-center">
-                            <div class="fs-2 fw-bold text-success">11</div>
-                            <div class="small text-muted">Nombre des routes réhabilitées</div>
-                        </div>
-                        <div class="col-md-4 text-center">
-                            <div class="fs-2 fw-bold text-success">7</div>
-                            <div class="small text-muted">Points touristiques</div>
-                        </div>
-                        <div class="col-md-4 text-center">
-                            <div class="fs-2 fw-bold text-success">245</div>
-                            <div class="small text-muted">Bus Disponibles</div>
-                        </div>
-                    </div>
-                </div>
+                
 
                 <p class="article-text">En 2026, nous sommes toujours ravis que nos services puissent vous satisfaire et que nous sommes toujours votre moyen de transport favori.
                   
                 </p>
+
+
+                <!-- Section Recrutement -->
+    <section class="recrutement-section py-5 bg-light">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-8">
+        
+        <!-- Header -->
+        <div class="text-center mb-5">
+          <span class="badge bg-primary bg-opacity-10 text-primary text-uppercase fw-bold px-3 py-2 rounded-pill mb-3">
+            <i class="bi bi-briefcase-fill me-2"></i>Carrières
+          </span>
+          <h2 class="display-5 fw-bold">Rejoignez l'équipe TRANSCO</h2>
+          <p class="text-muted lead">Postulez en quelques minutes</p>
+        </div>
+
+        <!-- Formulaire -->
+        <div class="form-recrutement bg-white rounded-4 shadow-lg p-4 p-md-5">
+          <form id="formRecrutement" action="#" method="POST" enctype="multipart/form-data">
+            
+            <!-- Infos personnelles -->
+            <h5 class="fw-bold mb-4 text-dark border-bottom pb-2">Informations personnelles</h5>
+            
+            <div class="row g-3 mb-4">
+              <div class="col-md-6">
+                <label class="form-label fw-semibold">Prénom *</label>
+                <input type="text" class="form-control form-control-lg" name="prenom" placeholder="Jean" required>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label fw-semibold">Nom *</label>
+                <input type="text" class="form-control form-control-lg" name="nom" placeholder="Dupont" required>
+              </div>
+            </div>
+
+            <div class="row g-3 mb-4">
+              <div class="col-md-6">
+                <label class="form-label fw-semibold">Email *</label>
+                <input type="email" class="form-control form-control-lg" name="email" placeholder="jean.dupont@email.com" required>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label fw-semibold">Téléphone *</label>
+                <input type="tel" class="form-control form-control-lg" name="telephone" placeholder="+243 ..." required>
+              </div>
+            </div>
+
+            <div class="mb-4">
+              <label class="form-label fw-semibold">Adresse</label>
+              <input type="text" class="form-control form-control-lg" name="adresse" placeholder="123 Avenue ...">
+            </div>
+
+            <!-- Poste -->
+            <h5 class="fw-bold mb-4 text-dark border-bottom pb-2 pt-3">Poste souhaité</h5>
+            
+            <div class="row g-3 mb-4">
+              <div class="col-md-6">
+                <label class="form-label fw-semibold">Type de poste *</label>
+                <select class="form-select form-select-lg" name="type_poste" required>
+                  <option value="" selected disabled>Choisir...</option>
+                  <option value="chauffeur">Chauffeur de bus</option>
+                  <option value="receveur">Receveur</option>
+                  <option value="technicien">Technicien de maintenance</option>
+                  <option value="agent">Agent de station</option>
+                  <option value="admin">Personnel administratif</option>
+                  <option value="rh">Ressources humaines</option>
+                </select>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label fw-semibold">Expérience *</label>
+                <select class="form-select form-select-lg" name="experience" required>
+                  <option value="" selected disabled>Choisir...</option>
+                  <option value="debutant">Débutant (0-2 ans)</option>
+                  <option value="confirme">Confirmé (3-5 ans)</option>
+                  <option value="expert">Expert (5+ ans)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="mb-4">
+              <label class="form-label fw-semibold">Prétentions salariales (USD/mois)</label>
+              <input type="number" class="form-control form-control-lg" name="salaire" placeholder="500" min="0">
+            </div>
+
+            <!-- Diplômes -->
+            <h5 class="fw-bold mb-4 text-dark border-bottom pb-2 pt-3">Formation</h5>
+            
+            <div class="mb-4">
+              <label class="form-label fw-semibold">Niveau d'études *</label>
+              <select class="form-select form-select-lg" name="niveau_etudes" required>
+                <option value="" selected disabled>Choisir...</option>
+                <option value="cepe">CEPE</option>
+                <option value="bepc">BEPC</option>
+                <option value="bac">Bac / Baccalauréat</option>
+                <option value="bac+2">Bac +2 (DUT, BTS)</option>
+                <option value="licence">Licence</option>
+                <option value="master">Master</option>
+                <option value="doctorat">Doctorat</option>
+              </select>
+            </div>
+
+            <div class="mb-4">
+              <label class="form-label fw-semibold">Diplômes et certifications</label>
+              <textarea class="form-control" name="diplomes" rows="3" placeholder="Listez vos diplômes pertinents..."></textarea>
+            </div>
+
+            <!-- Documents -->
+            <h5 class="fw-bold mb-4 text-dark border-bottom pb-2 pt-3">Documents</h5>
+            
+            <div class="mb-4">
+              <label class="form-label fw-semibold">CV (PDF) *</label>
+              <input type="file" class="form-control form-control-lg" name="cv" accept=".pdf,.doc,.docx" required>
+              <div class="form-text">Formats acceptés : PDF, DOC, DOCX (max 5Mo)</div>
+            </div>
+
+            <div class="mb-4">
+              <label class="form-label fw-semibold">Lettre de motivation *</label>
+              <input type="file" class="form-control form-control-lg" name="lettre" accept=".pdf,.doc,.docx" required>
+            </div>
+
+            <div class="mb-4">
+              <label class="form-label fw-semibold">Autres documents (certificats, permis...)</label>
+              <input type="file" class="form-control form-control-lg" name="autres" multiple accept=".pdf,.jpg,.png">
+              <div class="form-text">Vous pouvez sélectionner plusieurs fichiers</div>
+            </div>
+
+            <!-- Questions -->
+            <h5 class="fw-bold mb-4 text-dark border-bottom pb-2 pt-3">Questions complémentaires</h5>
+            
+            <div class="mb-4">
+              <label class="form-label fw-semibold">Pourquoi souhaitez-vous rejoindre TRANSCO ?</label>
+              <textarea class="form-control" name="motivation" rows="4" placeholder="Décrivez votre motivation..."></textarea>
+            </div>
+
+            <div class="mb-4">
+              <label class="form-label fw-semibold d-block">Permis de conduire (pour chauffeurs)</label>
+              <div class="form-check form-check-inline">
+                <input class="form-check-input" type="checkbox" name="permis[]" value="A">
+                <label class="form-check-label">A (Moto)</label>
+              </div>
+              <div class="form-check form-check-inline">
+                <input class="form-check-input" type="checkbox" name="permis[]" value="B">
+                <label class="form-check-label">B (Voiture)</label>
+              </div>
+              <div class="form-check form-check-inline">
+                <input class="form-check-input" type="checkbox" name="permis[]" value="C">
+                <label class="form-check-label">C (Poids lourd)</label>
+              </div>
+              <div class="form-check form-check-inline">
+                <input class="form-check-input" type="checkbox" name="permis[]" value="D">
+                <label class="form-check-label">D (Transport en commun)</label>
+              </div>
+            </div>
+
+            <div class="mb-4">
+              <label class="form-label fw-semibold">Date de disponibilité *</label>
+              <input type="date" class="form-control form-control-lg" name="disponibilite" required>
+            </div>
+
+            <!-- Conditions -->
+            <div class="mb-4 form-check">
+              <input type="checkbox" class="form-check-input" name="conditions" id="conditions" required>
+              <label class="form-check-label" for="conditions">
+                J'atteste que les informations fournies sont exactes et j'accepte que TRANSCO conserve mes données pour le traitement de ma candidature. *
+              </label>
+            </div>
+
+            <!-- Bouton -->
+            <div class="d-grid gap-2 d-md-flex justify-content-md-end mt-5">
+              <button type="reset" class="btn btn-outline-secondary btn-lg rounded-pill px-5">
+                <i class="bi bi-x-circle me-2"></i>Annuler
+              </button>
+              <button type="submit" class="btn btn-primary btn-lg rounded-pill px-5 fw-bold">
+                <i class="bi bi-send-fill me-2"></i>Envoyer ma candidature
+              </button>
+            </div>
+
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </div>
+    </section>
 
                 <!-- Tags -->
                 <div class="mt-5 pt-4 border-top">
