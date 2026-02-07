@@ -60,8 +60,8 @@
             const passengers = parseInt(document.getElementById('passengers').value) || 1;
             const totalPrice = price * passengers;
             
-            total.textContent = totalPrice.toLocaleString() + ' $';
-            per.textContent = price.toLocaleString() + ' $';
+            total.textContent = totalPrice.toLocaleString() + ' fc';
+            per.textContent = price.toLocaleString() + ' fc';
             
             display.style.display = 'block';
             display.style.animation = 'slideUp 0.5s ease';
